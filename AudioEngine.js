@@ -109,7 +109,7 @@ export class AudioEngine {
     const now = this.ctx.currentTime;
 
     // 1. Piercing dissonant triple shriek
-    const freqs =;
+    const freqs = [140, 180, 220];
     freqs.forEach((f, idx) => {
       const osc = this.ctx.createOscillator();
       const gain = this.ctx.createGain();
